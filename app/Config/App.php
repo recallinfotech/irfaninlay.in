@@ -48,6 +48,7 @@ class App extends BaseConfig
 
         if (PHP_SAPI !== 'cli' && isset($_SERVER['HTTP_HOST'])) {
             $scheme = (! empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+                || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https')
                 || (($_SERVER['SERVER_PORT'] ?? null) == 443)
                 ? 'https'
                 : 'http';
