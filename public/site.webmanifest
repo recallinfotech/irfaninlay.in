@@ -1,0 +1,17 @@
+{
+  "name": "Irfan Handicrafts",
+  "short_name": "Irfan Crafts",
+  "description": "Bespoke Makrana marble floor inlays, hand-carved wooden heirlooms, and antique Moradabad brassware.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#493324",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
