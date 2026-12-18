@@ -4,8 +4,8 @@
   "description": "Bespoke Makrana marble floor inlays, hand-carved wooden heirlooms, and antique Moradabad brassware.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF8F3",
-  "theme_color": "#493324",
+  "background_color": "#FAF7F0",
+  "theme_color": "#0E4D2B",
   "icons": [
     {
       "src": "/favicon.svg",

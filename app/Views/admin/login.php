@@ -20,15 +20,15 @@ $success   = session('success');
       .font-serif { font-family: 'Playfair Display', Georgia, serif; }
     </style>
   </head>
-  <body class="bg-[#FAF8F3] text-[#292521] min-h-screen flex items-center justify-center p-4">
-    <div class="max-w-md w-full bg-white rounded-2xl border border-[#493324]/12 shadow-[0_16px_40px_-16px_rgba(73,51,36,0.2)] p-8 space-y-6">
+  <body class="bg-[#FAF7F0] text-[#1B241E] min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-md w-full bg-white rounded-2xl border border-[#0E4D2B]/12 shadow-[0_16px_40px_-16px_rgba(14,77,43,0.2)] p-8 space-y-6">
       <div class="text-center space-y-2">
         <?php if (! empty($settings['logo'])): ?>
           <img src="<?= esc(asset_url($settings['logo'])) ?>" alt="<?= esc($brandName) ?>" class="h-12 w-auto mx-auto object-contain mb-2" />
         <?php endif; ?>
-        <p class="text-xs font-medium tracking-widest uppercase text-[#B38A4A]">Backend Management</p>
-        <h1 class="font-serif text-3xl font-semibold text-[#493324]"><?= esc($brandName) ?></h1>
-        <p class="text-sm text-[#5C534A]">Sign in to manage banners, services, products, gallery, settings &amp; enquiries.</p>
+        <p class="text-xs font-medium tracking-widest uppercase text-[#C48F23]">Backend Management</p>
+        <h1 class="font-serif text-3xl font-semibold text-[#0E4D2B]"><?= esc($brandName) ?></h1>
+        <p class="text-sm text-[#4B564D]">Sign in to manage banners, services, products, gallery, settings &amp; enquiries.</p>
       </div>
 
       <?php if ($error): ?>
@@ -46,20 +46,20 @@ $success   = session('success');
       <form method="post" action="<?= site_url('admin/login') ?>" class="space-y-4">
         <?= csrf_field() ?>
         <div>
-          <label for="identity" class="block text-xs font-medium text-[#493324] mb-1.5">Username or Email</label>
-          <input id="identity" name="identity" type="text" value="<?= esc(old('identity', '')) ?>" required placeholder="admin" class="w-full rounded-lg border border-[#493324]/20 bg-[#FAF8F3]/60 px-4 py-2.5 text-sm focus:outline-none focus:bg-white focus:border-[#B38A4A]" />
+          <label for="identity" class="block text-xs font-medium text-[#0E4D2B] mb-1.5">Username or Email</label>
+          <input id="identity" name="identity" type="text" value="<?= esc(old('identity', '')) ?>" required placeholder="admin" class="w-full rounded-lg border border-[#0E4D2B]/20 bg-[#FAF7F0]/60 px-4 py-2.5 text-sm focus:outline-none focus:bg-white focus:border-[#C48F23]" />
         </div>
         <div>
-          <label for="password" class="block text-xs font-medium text-[#493324] mb-1.5">Password</label>
-          <input id="password" name="password" type="password" required placeholder="••••••••" class="w-full rounded-lg border border-[#493324]/20 bg-[#FAF8F3]/60 px-4 py-2.5 text-sm focus:outline-none focus:bg-white focus:border-[#B38A4A]" />
+          <label for="password" class="block text-xs font-medium text-[#0E4D2B] mb-1.5">Password</label>
+          <input id="password" name="password" type="password" required placeholder="••••••••" class="w-full rounded-lg border border-[#0E4D2B]/20 bg-[#FAF7F0]/60 px-4 py-2.5 text-sm focus:outline-none focus:bg-white focus:border-[#C48F23]" />
         </div>
-        <button type="submit" class="w-full py-3 rounded-lg bg-[#493324] text-[#FAF8F3] text-sm font-medium hover:bg-[#38261A] transition-colors">
+        <button type="submit" class="w-full py-3 rounded-lg bg-[#0E4D2B] text-[#FAF7F0] text-sm font-medium hover:bg-[#0A391F] transition-colors">
           Sign In to Admin Panel
         </button>
       </form>
 
-      <div class="pt-4 border-t border-[#493324]/10 flex items-center justify-between text-xs text-[#5C534A]">
-        <a href="<?= base_url('/') ?>" class="hover:text-[#493324] underline underline-offset-4">← Back to Website</a>
+      <div class="pt-4 border-t border-[#0E4D2B]/10 flex items-center justify-between text-xs text-[#4B564D]">
+        <a href="<?= base_url('/') ?>" class="hover:text-[#0E4D2B] underline underline-offset-4">← Back to Website</a>
         <span>Default: <code>admin</code> / <code>Admin@123</code></span>
       </div>
     </div>
