@@ -3,7 +3,7 @@
 <?= $this->section('content') ?>
 <?php
 $brandName   = $settings['brand_name'] ?? 'Irfan Handicrafts';
-$whatsappNum = $settings['whatsapp_number'] ?? '919876543210';
+$whatsappNum = $settings['whatsapp_number'] ?? '919720658144';
 $images      = $product['images'] ?? [];
 $primaryImg  = $images[0] ?? ['url' => $product['primary_image'] ?? '', 'alt' => $product['name'], 'caption' => ''];
 $lbItems     = array_map(static function ($img) use ($product) {

@@ -3,7 +3,7 @@
 <?= $this->section('content') ?>
 <?php
 $brandName   = $settings['brand_name'] ?? 'Irfan Handicrafts';
-$whatsappNum = $settings['whatsapp_number'] ?? '919876543210';
+$whatsappNum = $settings['whatsapp_number'] ?? '919720658144';
 ?>
 <div class="bg-[#FAF8F3]">
   <section class="bg-[#E9DDC9]/45 border-b border-[#493324]/10 py-14 lg:py-20">

@@ -3,7 +3,7 @@
 <?= $this->section('content') ?>
 <?php
 $brandName        = $settings['brand_name'] ?? 'Irfan Handicrafts';
-$whatsappNum      = $settings['whatsapp_number'] ?? '919876543210';
+$whatsappNum      = $settings['whatsapp_number'] ?? '919720658144';
 $validationErrors = session('validation_errors') ?? [];
 $submitted        = session('enquiry_submitted');
 ?>
@@ -140,7 +140,7 @@ $submitted        = session('enquiry_submitted');
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div>
                 <label for="contact-mobile" class="block text-xs font-medium text-[#493324] mb-1.5">Mobile Number <span class="text-[#B38A4A]">*</span></label>
-                <input id="contact-mobile" name="mobile" type="tel" value="<?= esc(old('mobile', '')) ?>" placeholder="+91 98765 43210" required class="w-full rounded-lg border border-[#493324]/20 bg-[#FAF8F3]/60 px-4 py-2.5 text-sm text-[#292521] focus:outline-none focus:bg-white focus:border-[#B38A4A]" />
+                <input id="contact-mobile" name="mobile" type="tel" value="<?= esc(old('mobile', '')) ?>" placeholder="+91 97206 58144" required class="w-full rounded-lg border border-[#493324]/20 bg-[#FAF8F3]/60 px-4 py-2.5 text-sm text-[#292521] focus:outline-none focus:bg-white focus:border-[#B38A4A]" />
                 <?php if (! empty($validationErrors['mobile'])): ?><p class="mt-1 text-xs text-red-700"><?= esc($validationErrors['mobile']) ?></p><?php endif; ?>
               </div>
 

@@ -1,7 +1,7 @@
 <?php
 /** @var array $settings */
 $brandName   = $settings['brand_name'] ?? 'Irfan Handicrafts';
-$whatsappNum = $settings['whatsapp_number'] ?? '919876543210';
+$whatsappNum = $settings['whatsapp_number'] ?? '919720658144';
 ?>
 <section class="py-16 lg:py-20 bg-[#E9DDC9]/55 border-t border-[#493324]/10">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

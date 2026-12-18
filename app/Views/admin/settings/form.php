@@ -67,11 +67,11 @@
     <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
       <div>
         <label class="block text-xs font-medium text-[#493324] mb-1.5">WhatsApp Number (digits w/ country code) *</label>
-        <input type="text" name="whatsapp_number" required value="<?= esc(old('whatsapp_number', $item['whatsapp_number'] ?? '919876543210')) ?>" class="w-full rounded-lg border border-[#493324]/20 px-4 py-2.5 text-sm" />
+        <input type="text" name="whatsapp_number" required value="<?= esc(old('whatsapp_number', $item['whatsapp_number'] ?? '919720658144')) ?>" class="w-full rounded-lg border border-[#493324]/20 px-4 py-2.5 text-sm" />
       </div>
       <div>
         <label class="block text-xs font-medium text-[#493324] mb-1.5">Display Phone</label>
-        <input type="text" name="phone_display" value="<?= esc(old('phone_display', $item['phone_display'] ?? '+91 98765 43210')) ?>" class="w-full rounded-lg border border-[#493324]/20 px-4 py-2.5 text-sm" />
+        <input type="text" name="phone_display" value="<?= esc(old('phone_display', $item['phone_display'] ?? '+91 97206 58144')) ?>" class="w-full rounded-lg border border-[#493324]/20 px-4 py-2.5 text-sm" />
       </div>
       <div>
         <label class="block text-xs font-medium text-[#493324] mb-1.5">Contact Email *</label>

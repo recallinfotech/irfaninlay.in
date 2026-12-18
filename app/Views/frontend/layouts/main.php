@@ -4,7 +4,7 @@
 /** @var array $seo */
 $brandName    = $settings['brand_name'] ?? 'Irfan Handicrafts';
 $brandLogo    = $settings['logo'] ?? '';
-$whatsappNum  = $settings['whatsapp_number'] ?? '919876543210';
+$whatsappNum  = $settings['whatsapp_number'] ?? '919720658144';
 $activeNav    = $activeNav ?? '';
 $seoTitle     = $seo['title'] ?? ($settings['meta_title'] ?? $brandName);
 $seoDesc      = $seo['description'] ?? ($settings['meta_description'] ?? '');

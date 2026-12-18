@@ -2,7 +2,7 @@
 /** @var array $product */
 /** @var array $settings */
 $brandName   = $settings['brand_name'] ?? 'Irfan Handicrafts';
-$whatsappNum = $settings['whatsapp_number'] ?? '919876543210';
+$whatsappNum = $settings['whatsapp_number'] ?? '919720658144';
 $imageUrl    = asset_url($product['primary_image'] ?? '');
 $detailUrl   = site_url('products/' . $product['slug']);
 ?>
